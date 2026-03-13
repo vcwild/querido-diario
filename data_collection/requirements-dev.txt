@@ -239,6 +239,9 @@ cssselect==1.2.0 \
 dateparser==1.1.8 \
     --hash=sha256:070b29b5bbf4b1ec2cd51c96ea040dc68a614de703910a91ad1abba18f9f379f \
     --hash=sha256:86b8b7517efcc558f085a142cdb7620f0921543fcabdb538c8a4c4001d8178e3
+defusedxml==0.7.1 \
+    --hash=sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69 \
+    --hash=sha256:a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61
 distlib==0.3.7 \
     --hash=sha256:2e24928bc811348f0feb63014e97aaae3037f2cf48712d51ae61df7fd6075057 \
     --hash=sha256:9dafe54b34a028eafd95039d5e5d4851a13734540f1331060d31c9916e7147a8
@@ -871,9 +874,9 @@ rsa==4.7.2 \
 s3transfer==0.6.2 \
     --hash=sha256:b014be3a8a2aab98cfe1abc7229cc5a9a0cf05eb9c1f2b86b230fd8df3f78084 \
     --hash=sha256:cab66d3380cca3e70939ef2255d01cd8aece6a4907a9528740f668c4b0611861
-scrapy==2.11.0 \
-    --hash=sha256:3cbdedce0c3f0e0482d61be2d7458683be7cd7cf14b0ee6adfbaddb80f5b36a5 \
-    --hash=sha256:a7f36544d1f5ceb13cff9b7bc904bd7c0fc43a3af0fbe5aa2034fd937cf092d1
+scrapy==2.14.2 \
+    --hash=sha256:23bf5d37503ad16973bd09604b9c36249bd4bbc282c48ddedbf58105d4639337 \
+    --hash=sha256:dc6ddf6e1601fc6c50191d2e4d4a65497e37c4b848f542f21c9278a55f86af42
 scrapy-zyte-smartproxy==2.2.0 \
     --hash=sha256:a4a91549be7e4847a11a6283f388f4b5a9eaff4d55ba9bb77acaceaa65a62fb6 \
     --hash=sha256:f1b26e1aaaa838c4b43292fc004c3c8beb552b6b9bbfc3471e942f763db94a4e
